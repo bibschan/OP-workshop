@@ -1,0 +1,18 @@
+{
+  "name": "op-workshop",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@interledger/open-payments": "^7.4.0",
+    "express": "^5.2.1",
+    "readline": "^1.3.0"
+  }
+}
